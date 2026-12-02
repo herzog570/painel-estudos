@@ -294,6 +294,7 @@
       h += `<div class="card"><div class="card-h"><h3>Questões da prova no banco, por ano</h3></div>
         ${hbars(ex.anos.map(a => ({ label: a.ano, value: a.n || 0, cls: /^20(2|3)/.test(a.ano) ? "s2" : "s1" })), { fmt: v => String(v), labelW: 90, rowH: 20, width: 1100 })}</div>`;
     }
+    if (A.slug === "sussp" && window.IRMAS_VIEW) h += window.IRMAS_VIEW.render(state);   // comparação com provas irmãs
     return h;
   }
 

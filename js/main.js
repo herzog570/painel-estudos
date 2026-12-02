@@ -249,6 +249,7 @@
       if (d.filter === "ov-area") state.ovArea = e.target.value;
       if (d.filter === "ex-area") state.exArea = e.target.value;
       if (d.filter === "ex-zero") state.exHideZero = e.target.checked;
+      if (d.filter === "irma-sel") state.irma = e.target.value;
       render(); return;
     }
     if (d.sel) {
